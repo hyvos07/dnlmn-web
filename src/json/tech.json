@@ -72,6 +72,14 @@
         "title": "SpringBoot"
     },
     {
+        "icon": "/tech/ocp.png",
+        "title": "OpenShift"
+    },
+    {
+        "icon": "/tech/kibana.png",
+        "title": "Kibana"
+    },
+    {
         "icon": "https://github.com/user-attachments/assets/e40fc76b-c8d8-47c3-bb53-c7795abaf596",
         "title": "Supabase"
     }

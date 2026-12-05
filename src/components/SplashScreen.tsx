@@ -49,6 +49,7 @@ export default function SplashScreen() {
           alt="Logo"
           width={128}
           height={128}
+          priority
           className="w-32 h-32"
         />
         {/* <div className="text-xl md:text-2xl text-white font-semibold mx-10 text-center">

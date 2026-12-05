@@ -129,7 +129,7 @@ export default function Contact() {
           </div>
           <div className="flex flex-col lg:w-2/5 justify-center items-center max-lg:mt-10 max-lg:justify-center">
             <Image
-              src="/images/furina.png"
+              src="/images/furina.webp"
               alt="Furina"
               width={128}
               height={128}

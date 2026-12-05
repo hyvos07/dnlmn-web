@@ -4,7 +4,7 @@ import UnivButton from "./components/UnivButton";
 import ProjectButton from "./components/ProjectButton";
 import Spotify from "./components/Spotify";
 import ProfileImageCarousel from "./components/ProfileImageCarousel";
-import { Smartphone, PanelsTopLeft, HardDrive, GraduationCap, Telescope, Layers, Gamepad2, Joystick, Database, MessageCircleQuestion } from 'lucide-react';
+import { Smartphone, PanelsTopLeft, HardDrive, GraduationCap, Telescope, Layers, Gamepad2, Container, Database, MessageCircleQuestion } from 'lucide-react';
 import TechSlider from "./components/Slider";
 import techStackData from '../../json/tech.json';
 import ScrollReveal, { RevealItem } from '@/components/ScrollReveal';
@@ -47,31 +47,31 @@ export default function AboutContent() {
                     desc={"Django, SpringBoot, Node.js"}
                   />
                   <InterestItem
-                    icon={<Smartphone size={28} />}
-                    title="Mobile Development"
-                    desc={"Flutter, Dart, Android Studio"}
+                    icon={<Container size={28} />}
+                    title={"DevOps"}
+                    desc={"Docker, Kubernetes, OpenShift"}
                   />
-                  <InterestItem
-                    icon={<PanelsTopLeft size={28} />}
-                    title={"Web Development"}
-                    desc={"Next.js, Astro, React"}
-                  />
-                </div>
-                <div className="flex flex-col gap-8">
                   <InterestItem
                     icon={<Database size={28} />}
                     title="Database"
                     desc={"PostgreSQL, OracleDB, MongoDB"}
                   />
+                </div>
+                <div className="flex flex-col gap-8">
                   <InterestItem
-                    icon={<Joystick size={28} />}
-                    title={"Game Development"}
-                    desc={"Unity Engine, Godot"}
+                    icon={<PanelsTopLeft size={28} />}
+                    title={"Web Development"}
+                    desc={"Next.js, Astro, React"}
+                  />
+                  <InterestItem
+                    icon={<Smartphone size={28} />}
+                    title="Mobile Development"
+                    desc={"Flutter, Dart, Android Studio"}
                   />
                   <InterestItem
                     icon={<Gamepad2 size={28} />}
                     title="Gaming"
-                    desc={"Genshin Impact, Rhythm Game, CS2"}
+                    desc={"Hoyoverse, Rhythm Game, CS2"}
                   />
                 </div>
               </div>
