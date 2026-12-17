@@ -18,7 +18,6 @@ export const profileJsonLd = {
     sameAs: [
       'https://github.com/hyvos07',
       'https://www.linkedin.com/in/danielliman',
-      'https://x.com/hyvos_',
       'https://www.instagram.com/daniel.liman07/',
     ],
     affiliation: [

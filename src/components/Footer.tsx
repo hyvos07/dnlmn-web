@@ -1,10 +1,9 @@
-import { GitHubIcon, InstagramIcon, LinkedInIcon, XIcon } from './icons/SocialIcons';
+import { GitHubIcon, InstagramIcon, LinkedInIcon } from './icons/SocialIcons';
 import { socialLinks } from '@/lib/social';
 
 const profiles = [
   { label: 'GitHub', href: socialLinks.github, Icon: GitHubIcon },
   { label: 'LinkedIn', href: socialLinks.linkedin, Icon: LinkedInIcon },
-  { label: 'X', href: socialLinks.x, Icon: XIcon },
   { label: 'Instagram', href: socialLinks.instagram, Icon: InstagramIcon },
 ];
 

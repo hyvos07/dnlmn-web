@@ -14,7 +14,7 @@ export default function ExperienceContent() {
         <div className="w-full">
           <Timeline experiences={experiences} />
           <p className="font-semibold text-center max-md:text-sm text-lg mt-12 md:mt-20">
-            More informations can be found on my &nbsp;
+            More on my &nbsp;
             <a
               href="https://www.linkedin.com/in/danielliman/"
               target="_blank"
@@ -24,7 +24,7 @@ export default function ExperienceContent() {
               LinkedIn
               <span className="absolute left-0 bottom-0 h-[1px] bg-[#54b4e2] w-0 group-hover:w-full transition-all duration-300"></span>
             </a>
-            &nbsp; profile.
+            &nbsp; profile!
           </p>
         </div>
       </div>
