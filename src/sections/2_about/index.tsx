@@ -18,14 +18,14 @@ export default function AboutContent() {
   const _sliderItems = techStackData;
 
   return (
-    <ScrollReveal id="about" className="mt-6 py-16 flex flex-col gap-6">
+    <ScrollReveal id="about" className="max-w-full mt-6 py-16 flex flex-col gap-6">
       <div className="flex flex-col text-center gap-4">
         <RevealItem delay={0}>
           <h2 className="text-2xl lg:text-3xl font-semibold max-lg:mb-4 mb-8">About Me</h2>
         </RevealItem>
         <RevealItem contentClassName="flex justify-center lg:items-stretch md:items-center gap-8 max-lg:flex-col" className="lg:mb-6">
           <ProfileImageCarousel images={profileImages} alt="self images" />
-          <div className="flex flex-col justify-between gap-4 w-full lg:w-[360px]">
+          <div className="flex flex-col justify-between gap-4 w-full min-w-0 lg:w-[360px]">
             <AboutBox icon={<MessageCircleQuestion size={20} />} title="Who's Daniel?">
               <p className="text-sm text-zinc-300 text-left leading-relaxed">
                 Software engineer with a curiosity for Data Science, AI, and DevOps. I like building things that make systems smarter and work easier.

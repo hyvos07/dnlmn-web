@@ -70,9 +70,9 @@ export default function Contact() {
   };
 
   return (
-    <ScrollReveal id="cp" className="flex flex-col w-full max-w-[1440px] mx-auto justify-center items-center p-12 my-16">
+    <ScrollReveal id="cp" className="flex flex-col w-full max-w-[1440px] mx-auto justify-center items-center px-6 sm:px-12 py-12 my-16">
       <RevealItem className="w-full max-w-6xl">
-        <div className="flex max-lg:flex-col min-w-[325px] lg:min-w-[850px] gap-12 w-full px-12 p-10 pb-12 rounded-xl bg-[#131313]">
+        <div className="flex max-lg:flex-col gap-12 w-full px-6 sm:px-12 pt-10 pb-12 rounded-xl bg-[#131313]">
           <div className="flex flex-col lg:w-3/5 w-full">
             <div className="flex flex-wrap gap-5 max-sm:flex-col w-full justify-between items-center mb-8">
               <h2 className="text-2xl md:text-3xl font-semibold text-white max-sm:text-center">Let&apos;s build together!</h2>

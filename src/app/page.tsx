@@ -27,10 +27,10 @@ export default function HomePage() {
       />
       <SplashScreen />
       <NavBar />
-      <main className="flex flex-col justify-center items-center">
+      <main className="flex w-full flex-col justify-center items-center overflow-x-clip">
         <HomeContent />
         <div className={backgroundStyles.background}>
-          <div className="flex flex-col justify-center items-center px-12 mx-auto lg:px-44">
+          <div className="flex w-full min-w-0 flex-col justify-center items-center px-12 mx-auto lg:px-44">
             <AboutContent />
             <ProjectContent />
             <ExperienceContent />

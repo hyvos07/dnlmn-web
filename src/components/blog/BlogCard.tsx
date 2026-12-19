@@ -66,15 +66,15 @@ export default function BlogCard({ post, variant }: BlogCardProps) {
           </p>
 
           {/* Bottom row: Read more + tags */}
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-4">
             {/* "Read more" underline also animates on group hover */}
-            <span className="inline-flex items-center gap-1 text-sm font-medium text-[#54b4e2] relative w-fit">
+            <span className="inline-flex items-center gap-1 text-sm font-medium text-[#54b4e2] relative w-fit shrink-0">
               Read more
               <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
               <span className="absolute left-0 bottom-0 h-[1px] bg-[#54b4e2] w-0 group-hover:w-[calc(100%-1.25rem)] transition-all duration-300" />
             </span>
 
-            <div className="flex items-center gap-2 max-sm:hidden">
+            <div className="flex flex-wrap items-center justify-end gap-2 max-sm:hidden">
               {post.frontmatter.tags.map((tag, index) => (
                 <span
                   key={tag}
